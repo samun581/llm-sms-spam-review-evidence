@@ -1,0 +1,2234 @@
+TY  - CONF
+TI  - Multilingual SMS Spam Detection with Large Language Models
+T2  - 2025 33rd Signal Processing and Communications Applications Conference (SIU)
+SP  - 1
+EP  - 4
+AU  - A. Gündüz
+AU  - A. Özkan
+PY  - 2025
+KW  - Privacy
+KW  - Large language models
+KW  - Phishing
+KW  - Prevention and mitigation
+KW  - Signal processing
+KW  - Message services
+KW  - Multilingual
+KW  - Fraud
+KW  - Telecommunications
+KW  - Security
+KW  - Spam detection
+KW  - Large Language Models
+KW  - Open-source models
+KW  - Fine-tuning
+KW  - SMS classification
+KW  - Multilingual NLP
+KW  - Qwen 2.5
+KW  - ChatGPT-4o
+KW  - Phishing detection
+KW  - Fraud prevention
+DO  - 10.1109/SIU66497.2025.11112331
+JO  - 2025 33rd Signal Processing and Communications Applications Conference (SIU)
+IS  - 
+SN  - 2165-0608
+VO  - 
+VL  - 
+JA  - 2025 33rd Signal Processing and Communications Applications Conference (SIU)
+Y1  - 25-28 June 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Using Large Language Models to Detect Smishing Messages in Telecom Networks
+T2  - 2025 Seventh International Symposium on Computer, Consumer and Control (IS3C)
+SP  - 1
+EP  - 4
+AU  - C. -C. Chen
+AU  - H. -P. Chen
+AU  - Y. -S. Ku
+AU  - C. -F. Lai
+AU  - P. -J. Chen
+AU  - M. -H. Chen
+PY  - 2025
+KW  - Training
+KW  - Privacy
+KW  - Data privacy
+KW  - Phishing
+KW  - Large language models
+KW  - Computer architecture
+KW  - Message services
+KW  - Electronic mail
+KW  - Telecommunications
+KW  - Smart phones
+KW  - Smishing
+KW  - Large Language Model
+DO  - 10.1109/IS3C65361.2025.11131109
+JO  - 2025 Seventh International Symposium on Computer, Consumer and Control (IS3C)
+IS  - 
+SN  - 2770-0496
+VO  - 
+VL  - 
+JA  - 2025 Seventh International Symposium on Computer, Consumer and Control (IS3C)
+Y1  - 27-30 June 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Zero-Shot Prompting for SMS Spam Detection using Large Language Models
+T2  - 2026 9th International Conference on Inventive Computation Technologies (ICICT)
+SP  - 1546
+EP  - 1551
+AU  - B. Prasetiyo
+AU  - H. Ramadhan
+AU  - M. F. Al Hakim
+PY  - 2026
+KW  - Modeling
+KW  - Unsolicited e-mail
+KW  - Signal detection
+KW  - Poles and zeros
+KW  - Printing
+KW  - Labeling
+KW  - Large language models
+KW  - Filtering
+KW  - Filters
+KW  - Machine learning
+KW  - SMS Spam Detection
+KW  - Large Language Models
+KW  - Zero-Shot Prompting
+KW  - Prompt-Based Learning
+KW  - Text Classification
+DO  - 10.1109/ICICT68280.2026.11510775
+JO  - 2026 9th International Conference on Inventive Computation Technologies (ICICT)
+IS  - 
+SN  - 2767-7788
+VO  - 
+VL  - 
+JA  - 2026 9th International Conference on Inventive Computation Technologies (ICICT)
+Y1  - 15-17 April 2026
+ER  - 
+
+
+TY  - CONF
+TI  - A Comparative Study of Deep Learning and Transformer-based models for Multi-class SMS Classification
+T2  - 2026 10th International Artificial Intelligence and Data Processing Symposium (IDAP)
+SP  - 1
+EP  - 6
+AU  - L. Zendah
+AU  - Ö. Tonkal
+AU  - A. T. Karadeniz
+PY  - 2026
+KW  - Modeling
+KW  - Unsolicited e-mail
+KW  - Convolutional neural networks
+KW  - Transformers
+KW  - Printing
+KW  - Signal detection
+KW  - Long short term memory
+KW  - Machine learning
+KW  - Bit error rate
+KW  - Deep learning
+KW  - Spam Detection
+KW  - Phishing Detection
+KW  - SMS Classification
+KW  - SMS Smishing
+KW  - Deep Learning
+KW  - Transformer Models
+DO  - 10.1109/IDAP71869.2026.11727996
+JO  - 2026 10th International Artificial Intelligence and Data Processing Symposium (IDAP)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 10th International Artificial Intelligence and Data Processing Symposium (IDAP)
+Y1  - 5-6 Sept. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Application of Large Language Model-Based Data Augmentation in Short Text Classification
+T2  - 2026 IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)
+SP  - 1
+EP  - 5
+AU  - S. Zhou
+AU  - X. Mei
+PY  - 2026
+KW  - Modeling
+KW  - Data augmentation
+KW  - Large language models
+KW  - Training
+KW  - Translation
+KW  - Back
+KW  - Filtering
+KW  - Filters
+KW  - Text categorization
+KW  - Unsolicited e-mail
+KW  - Large Language Models (LLMs)
+KW  - Data Augmentation
+KW  - Short Text Classification
+KW  - Back-Translation
+KW  - EDA
+DO  - 10.1109/PRMVAI70103.2026.11605499
+JO  - 2026 IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)
+Y1  - 22-24 May 2026
+ER  - 
+
+
+TY  - CONF
+TI  - ScamDetector: Leveraging Fine-Tuned Language Models for Improved Fraudulent Call Detection
+T2  - TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON)
+SP  - 422
+EP  - 425
+AU  - P. Y. J. Nicholas
+AU  - P. C. Ng
+PY  - 2024
+KW  - Accuracy
+KW  - Generative AI
+KW  - Source coding
+KW  - Large language models
+KW  - Neural networks
+KW  - Linguistics
+KW  - Transformers
+KW  - Real-time systems
+KW  - Fraud
+KW  - IEEE Regions
+KW  - Scam Detection
+KW  - LLM
+KW  - GPT-2
+KW  - Llama-3
+DO  - 10.1109/TENCON61640.2024.10902894
+JO  - TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON)
+IS  - 
+SN  - 2159-3450
+VO  - 
+VL  - 
+JA  - TENCON 2024 - 2024 IEEE Region 10 Conference (TENCON)
+Y1  - 1-4 Dec. 2024
+ER  - 
+
+
+TY  - JOUR
+TI  - Smishing Detection Beyond English Benchmarks: A Critical Review and Benchmark Design for Code-Mixed Indic Text and On-Device Language Models
+T2  - IEEE Access
+SP  - 186487
+EP  - 186515
+AU  - B. P. Babu
+AU  - G. Yenduri
+AU  - S. Sidhardh
+AU  - A. Kamath
+AU  - J. G. Bert
+AU  - T. Amarsainadh
+PY  - 2026
+KW  - Modeling
+KW  - Codes
+KW  - Unsolicited e-mail
+KW  - Signal detection
+KW  - Detectors
+KW  - Multilingual
+KW  - Large language models
+KW  - Labeling
+KW  - Quantization (signal)
+KW  - Reviews
+KW  - Code-mixed text
+KW  - edge artificial intelligence
+KW  - Indic natural language processing
+KW  - low-resource languages
+KW  - mobile security
+KW  - on-device inference
+KW  - smishing
+KW  - SMS phishing
+DO  - 10.1109/ACCESS.2026.3748986
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 14
+VL  - 14
+JA  - IEEE Access
+Y1  - 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Adaptable and Reliable Text Classification using Large Language Models
+T2  - 2024 IEEE International Conference on Data Mining Workshops (ICDMW)
+SP  - 67
+EP  - 74
+AU  - Z. Wang
+AU  - Y. Pang
+AU  - Y. Lin
+AU  - X. Zhu
+PY  - 2024
+KW  - Sentiment analysis
+KW  - Machine learning algorithms
+KW  - Large language models
+KW  - Source coding
+KW  - Conferences
+KW  - Text categorization
+KW  - Multi label classification
+KW  - Reliability
+KW  - Data mining
+KW  - Software development management
+KW  - Large Language Models
+KW  - Text Classification
+KW  - Natural Language Processing
+KW  - Adaptive Learning
+KW  - Fine-Tuning
+KW  - Chat GPT-4
+KW  - Llama3
+DO  - 10.1109/ICDMW65004.2024.00015
+JO  - 2024 IEEE International Conference on Data Mining Workshops (ICDMW)
+IS  - 
+SN  - 2375-9259
+VO  - 
+VL  - 
+JA  - 2024 IEEE International Conference on Data Mining Workshops (ICDMW)
+Y1  - 9-9 Dec. 2024
+ER  - 
+
+
+TY  - CONF
+TI  - Optimizing SMS Spam Detection with Large Language Models and Transformer Architectures
+T2  - 2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)
+SP  - 1
+EP  - 6
+AU  - M. N. Ahmed
+AU  - A. S. M. Shakil Ahamed
+AU  - F. S. Tamim
+PY  - 2025
+KW  - Large language models
+KW  - Transfer learning
+KW  - Text categorization
+KW  - Linguistics
+KW  - Message services
+KW  - Transformers
+KW  - Reliability engineering
+KW  - Vectors
+KW  - Intelligent systems
+KW  - Logistics
+KW  - Machine Learning(ML)
+KW  - Deep learning(DL)
+KW  - Transfer Learning
+KW  - Text classification
+KW  - Spam detection
+KW  - and Large Language Model(LLM)
+DO  - 10.1109/ECCE64574.2025.11013998
+JO  - 2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)
+Y1  - 13-15 Feb. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - SecureNet: A Comparative Study of DeBERTa and Large Language Models for Phishing Detection
+T2  - 2024 IEEE 7th International Conference on Big Data and Artificial Intelligence (BDAI)
+SP  - 160
+EP  - 169
+AU  - S. Mahendru
+AU  - T. Pandit
+PY  - 2024
+KW  - Training
+KW  - Uniform resource locators
+KW  - Analytical models
+KW  - Adaptation models
+KW  - Phishing
+KW  - Large language models
+KW  - Transformers
+KW  - Data models
+KW  - Electronic mail
+KW  - Synthetic data
+KW  - machine learning
+KW  - DeBERTa V3
+KW  - Large language model
+KW  - GPT-4
+KW  - Gemini 1.5
+KW  - phishing
+DO  - 10.1109/BDAI62182.2024.10692765
+JO  - 2024 IEEE 7th International Conference on Big Data and Artificial Intelligence (BDAI)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 IEEE 7th International Conference on Big Data and Artificial Intelligence (BDAI)
+Y1  - 5-7 July 2024
+ER  - 
+
+
+TY  - CONF
+TI  - LLM for Telecom Fraud SMS Annotation & Classification: Integrating RAG and Multimodal Knowledge Enhancement
+T2  - 2025 9th IEEE International Conference on Network Intelligence and Digital Content (IC-NIDC)
+SP  - 168
+EP  - 172
+AU  - W. Liu
+AU  - Z. Han
+AU  - X. Peng
+AU  - L. Yang
+AU  - Y. Sun
+PY  - 2025
+KW  - Knowledge engineering
+KW  - Technological innovation
+KW  - Annotations
+KW  - Semantics
+KW  - Retrieval augmented generation
+KW  - Database systems
+KW  - Telecommunications
+KW  - Fraud
+KW  - LLM
+KW  - Telecom Fraud Detection
+KW  - SMS Classification
+KW  - Retrieval-Augmented Generation
+DO  - 10.1109/IC-NIDC67200.2025.11390443
+JO  - 2025 9th IEEE International Conference on Network Intelligence and Digital Content (IC-NIDC)
+IS  - 
+SN  - 2575-4955
+VO  - 
+VL  - 
+JA  - 2025 9th IEEE International Conference on Network Intelligence and Digital Content (IC-NIDC)
+Y1  - 7-9 Nov. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Prompt-based Adversarial Text Generation using Large Language Models
+T2  - 2025 IEEE Recent Advances in Intelligent Computational Systems (RAICS)
+SP  - 54
+EP  - 63
+AU  - V. R
+AU  - V. R
+AU  - A. John
+AU  - J. P. C. S
+PY  - 2025
+KW  - Filters
+KW  - Phishing
+KW  - Large language models
+KW  - Semantics
+KW  - Message services
+KW  - Cognition
+KW  - Electronic mail
+KW  - Safety
+KW  - Prompt engineering
+KW  - Tuning
+KW  - Large Language Models
+KW  - Adversarial Text Generation
+KW  - Natural Language Generation
+KW  - Smishing
+KW  - Prompt-based LLMs
+DO  - 10.1109/RAICS66191.2025.11332580
+JO  - 2025 IEEE Recent Advances in Intelligent Computational Systems (RAICS)
+IS  - 
+SN  - 2769-5565
+VO  - 
+VL  - 
+JA  - 2025 IEEE Recent Advances in Intelligent Computational Systems (RAICS)
+Y1  - 20-23 Nov. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - SmartSpend AI: An LLM-Based Intelligent Expense Management and Financial Analysis System
+T2  - 2026 10th International Conference on Electronics, Communication and Aerospace Technology (ICECA)
+SP  - 2261
+EP  - 2266
+AU  - S. S M
+AU  - C. Gowda
+AU  - K. M. Haneef
+AU  - S. G. Gosavi
+AU  - J. J
+PY  - 2026
+KW  - Large language models
+KW  - Retrieval augmented generation
+KW  - Optical character recognition
+KW  - Electronic mail
+KW  - Artificial intelligence
+KW  - Printing
+KW  - Modeling
+KW  - Accuracy
+KW  - Labeling
+KW  - Manuals
+KW  - Dashboard Visualization
+KW  - Expense Management
+KW  - Financial Analytics
+KW  - Large Language Models
+KW  - Optical Character Recognition
+KW  - Retrieval-Augmented Generation
+KW  - Transaction Classification
+DO  - 10.1109/ICECA70594.2026.11789922
+JO  - 2026 10th International Conference on Electronics, Communication and Aerospace Technology (ICECA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 10th International Conference on Electronics, Communication and Aerospace Technology (ICECA)
+Y1  - 26-28 Oct. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Using Large Language Models to Mitigate Human-Induced Bias in SMS Spam: An Empirical Approach
+T2  - 2025 IEEE 4th International Conference on AI in Cybersecurity (ICAIC)
+SP  - 1
+EP  - 7
+AU  - G. S. Fuhnwi
+AU  - M. Revelle
+AU  - B. Whitaker
+AU  - C. Izurieta
+PY  - 2025
+KW  - Accuracy
+KW  - Large language models
+KW  - Text categorization
+KW  - Training data
+KW  - Machine learning
+KW  - Linguistics
+KW  - Message services
+KW  - Labeling
+KW  - Smart phones
+KW  - Context modeling
+KW  - SMS
+KW  - LLMs
+KW  - Bias
+KW  - Fairness
+KW  - EOD
+KW  - SPD
+KW  - Balanced Accuracy
+DO  - 10.1109/ICAIC63015.2025.10848636
+JO  - 2025 IEEE 4th International Conference on AI in Cybersecurity (ICAIC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE 4th International Conference on AI in Cybersecurity (ICAIC)
+Y1  - 5-7 Feb. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Personalized SMS Interventions for Type 2 Diabetes Self-Management: System Architecture, Cohort Framework, and Machine Learning Approach
+T2  - 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)
+SP  - 776
+EP  - 780
+AU  - M. S. Bhuiyan
+PY  - 2026
+KW  - Modeling
+KW  - Reinforcement learning
+KW  - Machine learning
+KW  - Diabetes
+KW  - Management
+KW  - Large language models
+KW  - Artificial intelligence
+KW  - Human in the loop
+KW  - Architecture
+KW  - Computer architecture
+KW  - Type 2 Diabetes
+KW  - SMS Intervention
+KW  - Mobile Health
+KW  - Machine Learning
+KW  - Reinforcement Learning
+KW  - Large Language Models
+KW  - Digital Health
+KW  - Personalized Healthcare
+KW  - Cohort Study
+DO  - 10.1109/GCCE70022.2026.11819734
+JO  - 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)
+IS  - 
+SN  - 2693-0854
+VO  - 
+VL  - 
+JA  - 2026 IEEE 15th Global Conference on Consumer Electronics (GCCE)
+Y1  - 26-29 Oct. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Email & SMS Spam Detection
+T2  - 2026 International Conference on Intelligent and Smart Computing (iSmartComp)
+SP  - 62
+EP  - 66
+AU  - A. Singh
+AU  - A. M. Tripathi
+AU  - S. Setia
+AU  - T. Shrivastava
+AU  - R. Kumar
+AU  - J. P. Narayan
+PY  - 2026
+KW  - Modeling
+KW  - Unsolicited e-mail
+KW  - Electronic mail
+KW  - Bit error rate
+KW  - Signal detection
+KW  - Filtering
+KW  - Machine learning
+KW  - Printing
+KW  - Support vector machines
+KW  - Filters
+KW  - SVM
+KW  - BERT
+KW  - Naive Bayes
+KW  - SMS
+KW  - spam
+DO  - 10.1109/iSmartComp69669.2026.11801055
+JO  - 2026 International Conference on Intelligent and Smart Computing (iSmartComp)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Intelligent and Smart Computing (iSmartComp)
+Y1  - 29-30 Aug. 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - An Efficient Approach for Code-Mixed Emotion Classification Applying Machine Learning
+T2  - IEEE Access
+SP  - 166973
+EP  - 166986
+AU  - A. Mahmood
+AU  - M. Torres-Ruiz
+AU  - Z. Ahmad
+AU  - H. Farid
+AU  - I. Ameer
+AU  - R. Quintero
+PY  - 2025
+KW  - Machine learning
+KW  - Social networking (online)
+KW  - Transformers
+KW  - Feature extraction
+KW  - Deep learning
+KW  - Message services
+KW  - Emotion recognition
+KW  - Emojis
+KW  - Context modeling
+KW  - Transfer learning
+KW  - Code-mixed text
+KW  - English and Roman Urdu
+KW  - emotion classification
+KW  - multi-label emotion classification
+KW  - classical machine learning
+KW  - generative AI
+KW  - large language models
+DO  - 10.1109/ACCESS.2025.3598754
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 13
+VL  - 13
+JA  - IEEE Access
+Y1  - 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection
+T2  - 2026 21st European Dependable Computing Conference Companion Proceedings (EDCC-C)
+SP  - 102
+EP  - 109
+AU  - A. ElZemity
+AU  - J. Sylvester
+AU  - B. Arief
+AU  - R. De Lemos
+PY  - 2026
+KW  - Large language models
+KW  - Modeling
+KW  - Tuning
+KW  - Training
+KW  - Optimization
+KW  - Unsolicited e-mail
+KW  - Labeling
+KW  - Synthetic data
+KW  - Generative Pre-trained transformer
+KW  - Accuracy
+KW  - agentic AI
+KW  - knowledge distillation
+KW  - large language models
+KW  - synthetic data generation
+KW  - SMS spam detection
+DO  - 10.23919/EDCCCCPS00002.2026.00043
+JO  - 2026 21st European Dependable Computing Conference Companion Proceedings (EDCC-C)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 21st European Dependable Computing Conference Companion Proceedings (EDCC-C)
+Y1  - 7-10 April 2026
+ER  - 
+
+
+TY  - CONF
+TI  - AI-Enabled Agricultural Advisory via GSM: A Review of SMS and IVR-Based Approaches for Bridging the Digital Divide
+T2  - 2025 International Conference on Decision Aid Sciences and Applications (DASA)
+SP  - 987
+EP  - 992
+AU  - E. Ramalakshmi
+AU  - J. Pallerla
+AU  - V. R. Goli
+AU  - V. Gone
+PY  - 2025
+KW  - Broadcasting
+KW  - Broadcast technology
+KW  - Recommender systems
+KW  - Collaborative filtering
+KW  - Information filtering
+KW  - Filtering theory
+KW  - Integrated circuits
+KW  - Feedback
+KW  - Filters
+KW  - SIM card
+KW  - Artificial Intelligence (AI)
+KW  - Agriculture
+KW  - Large Language Models (LLMs)
+KW  - Offline AI
+KW  - Retrieval-Augmented Generation (RAG)
+KW  - GSM
+KW  - Short Message Service (SMS)
+KW  - Interactive Voice Response (IVR)
+DO  - 10.1109/DASA68193.2025.11499117
+JO  - 2025 International Conference on Decision Aid Sciences and Applications (DASA)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Decision Aid Sciences and Applications (DASA)
+Y1  - 1-2 Dec. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Detecting Spam and Malware Using BERT and LLMs
+T2  - 2024 25th International Arab Conference on Information Technology (ACIT)
+SP  - 1
+EP  - 6
+AU  - S. Altamimi
+AU  - M. Ababneh
+PY  - 2024
+KW  - Measurement
+KW  - Accuracy
+KW  - Prevention and mitigation
+KW  - Bidirectional control
+KW  - Transformers
+KW  - Malware
+KW  - Encoding
+KW  - Natural language processing
+KW  - Computer security
+KW  - Resilience
+KW  - Large Language Model
+KW  - Bidirectional Encoder Representations Transformers
+KW  - Deep Learning
+KW  - Machine Learning
+KW  - Natural Language Processing
+KW  - Malware Detection
+DO  - 10.1109/ACIT62805.2024.10877264
+JO  - 2024 25th International Arab Conference on Information Technology (ACIT)
+IS  - 
+SN  - 2831-4948
+VO  - 
+VL  - 
+JA  - 2024 25th International Arab Conference on Information Technology (ACIT)
+Y1  - 10-12 Dec. 2024
+ER  - 
+
+
+TY  - CONF
+TI  - LLM-Enhanced Domain Knowledge Integration for Automated Severity Level and HMM Classification of Aviation Hazards
+T2  - 2025 IEEE 7th International Conference on Civil Aviation Safety and Information Technology (ICCASIT)
+SP  - 489
+EP  - 494
+AU  - J. Li
+AU  - Y. Li
+AU  - D. He
+PY  - 2025
+KW  - Accuracy
+KW  - Databases
+KW  - Prevention and mitigation
+KW  - Large language models
+KW  - Retrieval augmented generation
+KW  - Hidden Markov models
+KW  - Safety management
+KW  - Standardization
+KW  - Airports
+KW  - Hazards
+KW  - LLMs
+KW  - RAG
+KW  - Human-Machine-Management classification
+KW  - SMS
+DO  - 10.1109/ICCASIT66611.2025.11348759
+JO  - 2025 IEEE 7th International Conference on Civil Aviation Safety and Information Technology (ICCASIT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE 7th International Conference on Civil Aviation Safety and Information Technology (ICCASIT)
+Y1  - 22-24 Oct. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Demonstration of Automation of Network Configuration Generation using Generative AI
+T2  - 2024 20th International Conference on Network and Service Management (CNSM)
+SP  - 1
+EP  - 3
+AU  - S. Chakraborty
+AU  - N. Chitta
+AU  - R. Sundaresan
+PY  - 2024
+KW  - Automation
+KW  - Generative AI
+KW  - Large language models
+KW  - Tariffs
+KW  - Artificial neural networks
+KW  - Planning
+KW  - Internet of Things
+KW  - Testing
+KW  - Business
+KW  - Artificial Intelligence
+KW  - Network Provisioning
+KW  - Generative AI
+DO  - 10.23919/CNSM62983.2024.10814437
+JO  - 2024 20th International Conference on Network and Service Management (CNSM)
+IS  - 
+SN  - 2165-963X
+VO  - 
+VL  - 
+JA  - 2024 20th International Conference on Network and Service Management (CNSM)
+Y1  - 28-31 Oct. 2024
+ER  - 
+
+
+TY  - CONF
+TI  - Automation of Network Configuration Generation using Large Language Models
+T2  - 2024 20th International Conference on Network and Service Management (CNSM)
+SP  - 1
+EP  - 7
+AU  - S. Chakraborty
+AU  - N. Chitta
+AU  - R. Sundaresan
+PY  - 2024
+KW  - Automation
+KW  - Costs
+KW  - 5G mobile communication
+KW  - Large language models
+KW  - Tariffs
+KW  - Artificial neural networks
+KW  - Planning
+KW  - Internet of Things
+KW  - Testing
+KW  - Business
+KW  - Artificial Intelligence
+KW  - Network Automation and Management
+KW  - Large Language Models
+KW  - Generative AI
+DO  - 10.23919/CNSM62983.2024.10814407
+JO  - 2024 20th International Conference on Network and Service Management (CNSM)
+IS  - 
+SN  - 2165-963X
+VO  - 
+VL  - 
+JA  - 2024 20th International Conference on Network and Service Management (CNSM)
+Y1  - 28-31 Oct. 2024
+ER  - 
+
+
+TY  - CONF
+TI  - CrowdShield: A Smartphone-Based AIoT Framework for Real-Time Women's Safety Using Emotion-Aware Voice Recognition and LLM-Powered Alert Classification
+T2  - 2025 International Conference on Computing and Communications (COMPUTINGCON)
+SP  - 1
+EP  - 8
+AU  - A. Anand
+AU  - A. N. A
+AU  - A. Narayan
+AU  - A. Titus
+AU  - K. K. K S
+AU  - S. S. Kumar
+PY  - 2025
+KW  - Emotion recognition
+KW  - Privacy
+KW  - Accuracy
+KW  - Intent recognition
+KW  - Large language models
+KW  - Speech recognition
+KW  - Edge AI
+KW  - Real-time systems
+KW  - Safety
+KW  - Multilingual
+KW  - Emotion Recognition
+KW  - Speech Processing
+KW  - Edge AI
+KW  - Large Language Models
+KW  - Intent Classification
+KW  - AIoT
+KW  - Women's Safety
+KW  - Real-Time Alert Systems
+KW  - Privacy-Preserving AI
+KW  - MultiChannel Communication
+KW  - Smartphone Security
+DO  - 10.1109/COMPUTINGCON64838.2025.11378017
+JO  - 2025 International Conference on Computing and Communications (COMPUTINGCON)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Computing and Communications (COMPUTINGCON)
+Y1  - 1-3 Sept. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Breaking Free from Ivory Tower: Evaluating and Enhancing Real-world Chinese Underground Adversarial Jargon Detection
+T2  - 2026 IEEE Symposium on Security and Privacy (SP)
+SP  - 417
+EP  - 435
+AU  - Z. Jiang
+AU  - M. Liu
+AU  - Y. Qin
+AU  - B. Liu
+PY  - 2026
+KW  - Modeling
+KW  - Signal detection
+KW  - Taxonomy
+KW  - Large language models
+KW  - Printing
+KW  - Labeling
+KW  - Accuracy
+KW  - Conferences
+KW  - Fraud
+KW  - Security
+KW  - adversarial jargon
+KW  - chinese underground communities
+KW  - content moderation
+KW  - large language models
+KW  - adversarial text
+KW  - retrieval augmented generation
+KW  - lora fine tuning
+DO  - 10.1109/SP63933.2026.00233
+JO  - 2026 IEEE Symposium on Security and Privacy (SP)
+IS  - 
+SN  - 2375-1207
+VO  - 
+VL  - 
+JA  - 2026 IEEE Symposium on Security and Privacy (SP)
+Y1  - 18-21 May 2026
+ER  - 
+
+
+TY  - CONF
+TI  - CoorLog: Efficient-Generalizable Log Anomaly Detection via Adaptive Coordinator in Software Evolution
+T2  - 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+SP  - 1119
+EP  - 1131
+AU  - P. Xiao
+AU  - C. Duan
+AU  - M. He
+AU  - T. Jia
+AU  - Y. Wu
+AU  - J. Xu
+AU  - G. Gao
+AU  - L. Zhang
+AU  - W. Hong
+AU  - Y. Li
+AU  - G. Huang
+PY  - 2025
+KW  - Training
+KW  - Adaptation models
+KW  - Large language models
+KW  - Computational modeling
+KW  - Semantics
+KW  - Collaboration
+KW  - Software
+KW  - Software reliability
+KW  - Anomaly detection
+KW  - Software engineering
+KW  - System Logs
+KW  - Anomaly Detection
+KW  - Large Language Models
+KW  - Software Evolution
+KW  - Model Collaboration
+DO  - 10.1109/ASE63991.2025.00097
+JO  - 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+IS  - 
+SN  - 2643-1572
+VO  - 
+VL  - 
+JA  - 2025 40th IEEE/ACM International Conference on Automated Software Engineering (ASE)
+Y1  - 16-20 Nov. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Safe, Suspicious, or Phishing? Classifying SMS with LLMs
+T2  - 2025 SICE Festival with Annual Conference (SICE FES)
+SP  - 1588
+EP  - 1593
+AU  - P. Laowaphong
+AU  - S. Panyawong
+AU  - P. Luekhong
+AU  - P. Teppap
+AU  - M. Okada
+AU  - P. Tipaksorn
+AU  - P. Tipauksorn
+PY  - 2025
+KW  - Accuracy
+KW  - Explainable AI
+KW  - Phishing
+KW  - Metadata
+KW  - Message services
+KW  - Transformers
+KW  - Mobile security
+KW  - Electronic mail
+KW  - Timing
+KW  - Standards
+KW  - SMS phishing
+KW  - classification
+KW  - transformer model
+KW  - explainable AI
+KW  - natural language processing
+KW  - mobile security
+DO  - 10.23919/SICEFES67750.2025.11236580
+JO  - 2025 SICE Festival with Annual Conference (SICE FES)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 SICE Festival with Annual Conference (SICE FES)
+Y1  - 9-12 Sept. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Zero-Training Fraud Detection in a Large Messaging Platform?
+T2  - 2025 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+SP  - 756
+EP  - 764
+AU  - S. F. Schwarz
+AU  - P. Fonseca
+AU  - A. Rocha
+PY  - 2025
+KW  - Training
+KW  - Phishing
+KW  - Large language models
+KW  - Forensics
+KW  - Message services
+KW  - Threat assessment
+KW  - Real-time systems
+KW  - Electronic mail
+KW  - Fraud
+KW  - Labeling
+KW  - smishing prevention
+KW  - anti-fraud
+KW  - digital forensics
+KW  - large language models
+DO  - 10.1109/WACVW65960.2025.00090
+JO  - 2025 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+IS  - 
+SN  - 2690-621X
+VO  - 
+VL  - 
+JA  - 2025 IEEE/CVF Winter Conference on Applications of Computer Vision Workshops (WACVW)
+Y1  - 28 Feb.-4 March 2025
+ER  - 
+
+
+TY  - CONF
+TI  - A Scalable Hybrid Approach to Detecting Fraud with Machine Learning
+T2  - 2025 33rd European Signal Processing Conference (EUSIPCO)
+SP  - 1297
+EP  - 1301
+AU  - S. B. Abid
+AU  - B. Fuchs
+AU  - G. Haberkorn
+AU  - K. Jepsen
+AU  - A. Krampetz
+AU  - D. Matthes
+PY  - 2025
+KW  - Adaptation models
+KW  - Accuracy
+KW  - Limiting
+KW  - Supervised learning
+KW  - Machine learning
+KW  - Manuals
+KW  - Fraud
+KW  - Telecommunications
+KW  - Indexes
+KW  - Unsupervised learning
+KW  - Telecom Fraud Detection
+KW  - Machine Learning
+KW  - Supervised Learning
+KW  - Unsupervised Learning
+KW  - Anomaly Detection
+DO  - 10.23919/EUSIPCO63237.2025.11226618
+JO  - 2025 33rd European Signal Processing Conference (EUSIPCO)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 33rd European Signal Processing Conference (EUSIPCO)
+Y1  - 8-12 Sept. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - A Unified Intelligent Care Agent Framework Using Large Language Models for City-Scale Patient Accessibility, Multilingual Support, and Early Clinical Intervention
+T2  - 2026 3rd International Conference on Cognitive Computing and Artificial Intelligence (ICCCAI)
+SP  - 01
+EP  - 06
+AU  - J. D
+AU  - M. Ajmeer A
+AU  - A. Geo A.V
+PY  - 2026
+KW  - Artificial intelligence
+KW  - Modeling
+KW  - Hospitals
+KW  - Internet of Things
+KW  - Multilingual
+KW  - Recording
+KW  - Medical services
+KW  - Large language models
+KW  - Modules (abstract algebra)
+KW  - Printing
+KW  - Large Language Models
+KW  - Healthcare AI
+KW  - Patient Accessibility
+KW  - EHR Integration
+KW  - FHIR
+KW  - Multilingual NLP
+KW  - Early Disease Detection
+KW  - Intelligent Triage
+KW  - Emergency AI
+KW  - Disability Support
+KW  - City-Scale Deployment
+DO  - 10.1109/ICCCAI69309.2026.11759165
+JO  - 2026 3rd International Conference on Cognitive Computing and Artificial Intelligence (ICCCAI)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 3rd International Conference on Cognitive Computing and Artificial Intelligence (ICCCAI)
+Y1  - 27-28 Aug. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Generative AI-Driven Multi-Vector Phishing, Vishing, and Smishing Emulation with Adaptive Defense Training Framework
+T2  - 2026 International Conference on Future and Advanced Computing Technologies (ICFACT)
+SP  - 1
+EP  - 6
+AU  - S. Ramamoorthi
+AU  - C. V. Jeshwanth
+AU  - P. L. C. Sai
+AU  - D. P. Kumar
+AU  - M. M. Sithik
+AU  - S. Priya
+PY  - 2026
+KW  - Training
+KW  - Social engineering (security)
+KW  - Phishing
+KW  - Vectors
+KW  - Electronic mail
+KW  - Generative AI
+KW  - Simulation
+KW  - Artificial intelligence
+KW  - Timing
+KW  - Emulation
+KW  - Generative AI
+KW  - Phishing Emulation
+KW  - Smishing
+KW  - Vishing
+KW  - Cybersecurity Training
+KW  - AI Coach
+KW  - Multilingual Learning
+KW  - Threat Simulation
+KW  - Adaptive Defense
+KW  - Human-Centered Security
+DO  - 10.1109/ICFACT66887.2026.11518188
+JO  - 2026 International Conference on Future and Advanced Computing Technologies (ICFACT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Future and Advanced Computing Technologies (ICFACT)
+Y1  - 26-27 March 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - MobileLLM: Semantic-Enhanced Large Language Model for Multimodal Cellular Traffic Prediction in Urban Networks
+T2  - IEEE Transactions on Mobile Computing
+SP  - 14656
+EP  - 14671
+AU  - H. Wang
+AU  - J. Chen
+AU  - X. Song
+PY  - 2026
+KW  - Feeds
+KW  - Filtering
+KW  - Filters
+KW  - Communication systems
+KW  - Internet
+KW  - Computer networks
+KW  - Base stations
+KW  - Mobile communication
+KW  - Cellular networks
+KW  - Cellular radio
+KW  - Cellular traffic prediction
+KW  - large language models
+KW  - spatiotemporal forecasting
+KW  - multi-modal analysis
+KW  - semantic context integration
+DO  - 10.1109/TMC.2026.3684577
+JO  - IEEE Transactions on Mobile Computing
+IS  - 9
+SN  - 1558-0660
+VO  - 25
+VL  - 25
+JA  - IEEE Transactions on Mobile Computing
+Y1  - Sept. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Reducing Human-Induced Label Bias in SMS Spam with Context-Enhanced Clustering (CEC)
+T2  - 2025 IEEE International Conference on Cyber Security and Resilience (CSR)
+SP  - 71
+EP  - 76
+AU  - G. S. Fuhnwi
+AU  - A. M. Reinhold
+AU  - C. Izurieta
+PY  - 2025
+KW  - Accuracy
+KW  - Prevention and mitigation
+KW  - Training data
+KW  - Machine learning
+KW  - Metadata
+KW  - Message services
+KW  - Feature extraction
+KW  - Robustness
+KW  - Smart phones
+KW  - Resilience
+KW  - CEC
+KW  - SMS
+KW  - Bias
+KW  - Mitigation
+KW  - EOD
+KW  - TED
+KW  - SPD
+KW  - LLM
+DO  - 10.1109/CSR64739.2025.11130032
+JO  - 2025 IEEE International Conference on Cyber Security and Resilience (CSR)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Cyber Security and Resilience (CSR)
+Y1  - 4-6 Aug. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - BantayText: Machine Learning-Based Detection of Scam SMS in the Philippines
+T2  - 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+SP  - 719
+EP  - 724
+AU  - P. Parker
+AU  - M. H. Sanchez
+AU  - N. Harry So
+AU  - L. R. Jaime
+AU  - A. Hiro Ishikawa
+AU  - N. Zamin
+PY  - 2025
+KW  - Accuracy
+KW  - Computational modeling
+KW  - Large language models
+KW  - Neural networks
+KW  - Pipelines
+KW  - Machine learning
+KW  - Message services
+KW  - Real-time systems
+KW  - Bayes methods
+KW  - Protection
+KW  - scam detection
+KW  - machine learning
+KW  - short messaging system (SMS)
+KW  - spam
+KW  - Filipino scam message
+DO  - 10.1109/FMLDS67896.2025.00121
+JO  - 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+Y1  - 2-5 Nov. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - LoRA and ReFT Optimized Explainable Machine Learning and Deep Learning Framework for SMS Spam Detection
+T2  - 2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)
+SP  - 1
+EP  - 6
+AU  - S. H. Chowdhury
+AU  - M. I. Hussain
+AU  - M. Shovon
+AU  - M. S. Morzina
+AU  - M. M. Hossain
+AU  - M. Mamun
+PY  - 2025
+KW  - Generative Pre-trained transformer
+KW  - Deep learning
+KW  - Explainable AI
+KW  - LoRa
+KW  - Manuals
+KW  - Predictive models
+KW  - Message services
+KW  - Feature extraction
+KW  - Encoding
+KW  - Optimization
+KW  - SMS Spam Detection
+KW  - LoRA Optimization
+KW  - ReFT Optimization
+KW  - Explainable AI
+DO  - 10.1109/QPAIN66474.2025.11171842
+JO  - 2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN)
+Y1  - 31 July-2 Aug. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Contrastive Evidence Retrieval-Augmented Generation for Scam Text Detection
+T2  - 2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)
+SP  - 1089
+EP  - 1093
+AU  - Y. Huang
+AU  - W. Sun
+AU  - J. Guo
+PY  - 2026
+KW  - Retrieval augmented generation
+KW  - Large language models
+KW  - Testing
+KW  - Modeling
+KW  - Signal detection
+KW  - Phishing
+KW  - Printing
+KW  - Protocols
+KW  - Conferences
+KW  - Equations
+KW  - retrieval-augmented generation
+KW  - scam-text detection
+KW  - evidence conflict
+KW  - uncertainty
+KW  - temporal generalization
+KW  - adversarial robustness
+DO  - 10.1109/CBASE71970.2026.11797042
+JO  - 2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)
+Y1  - 23-25 Oct. 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - Multi-Layer Honeypot Framework for Defending Pre-Trained Language Models Against Backdoor Attacks in Classification Tasks
+T2  - IEEE Transactions on Information Forensics and Security
+SP  - 9666
+EP  - 9678
+AU  - H. El Alami
+AU  - D. B. Rawat
+PY  - 2026
+KW  - Modeling
+KW  - Labeling
+KW  - Automatic speech recognition
+KW  - Tuning
+KW  - Toxicology
+KW  - Cleaning
+KW  - Training
+KW  - Transformers
+KW  - Robustness
+KW  - Monitoring
+KW  - Cybersecurity
+KW  - privacy
+KW  - backdoor attack
+KW  - artificial intelligence
+KW  - large language model
+DO  - 10.1109/TIFS.2026.3744635
+JO  - IEEE Transactions on Information Forensics and Security
+IS  - 
+SN  - 1556-6021
+VO  - 21
+VL  - 21
+JA  - IEEE Transactions on Information Forensics and Security
+Y1  - 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Performance Benchmarking of ML and DL Approaches for TextClassification Across Multiple Datasets
+T2  - 2026 7th International Conference on Computer Engineering and Application (ICCEA)
+SP  - 597
+EP  - 601
+AU  - K. Li
+AU  - Y. Zhu
+PY  - 2026
+KW  - Modeling
+KW  - Algorithms
+KW  - Text categorization
+KW  - Transformers
+KW  - Long short term memory
+KW  - Training
+KW  - Machine learning
+KW  - Deep learning
+KW  - Accuracy
+KW  - Printing
+KW  - Text classification
+KW  - Machine learning
+KW  - Deep learning
+KW  - Transformer
+KW  - Natural language processing
+DO  - 10.1109/ICCEA69962.2026.11743541
+JO  - 2026 7th International Conference on Computer Engineering and Application (ICCEA)
+IS  - 
+SN  - 2159-1288
+VO  - 
+VL  - 
+JA  - 2026 7th International Conference on Computer Engineering and Application (ICCEA)
+Y1  - 15-17 May 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - MalQwen: Fine Tuned LLM for Static Android Malware Analysis Report
+T2  - IEEE Access
+SP  - 208483
+EP  - 208497
+AU  - T. G. S. Priambodo
+AU  - A. O. Prabowo
+AU  - A. D. Puspitarini
+AU  - R. A. H. Winarso
+AU  - N. Aisyah
+AU  - M. Y. Pratama
+AU  - D. Purwitasari
+AU  - B. A. Pratomo
+PY  - 2025
+KW  - Malware
+KW  - Codes
+KW  - Operating systems
+KW  - Feature extraction
+KW  - Static analysis
+KW  - Security
+KW  - Cyber threat intelligence
+KW  - Training
+KW  - Data mining
+KW  - Adaptation models
+KW  - Android malware analysis
+KW  - large language model
+KW  - LoRA fine-tuning
+KW  - static analysis
+KW  - report generation
+DO  - 10.1109/ACCESS.2025.3637047
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 13
+VL  - 13
+JA  - IEEE Access
+Y1  - 2025
+ER  - 
+
+
+TY  - JOUR
+TI  - Smishing Detection From a Messaging Platform View
+T2  - IEEE Access
+SP  - 143449
+EP  - 143464
+AU  - S. F. Schwarz
+AU  - P. Fonseca
+AU  - A. Rocha
+PY  - 2025
+KW  - Phishing
+KW  - Uniform resource locators
+KW  - Message services
+KW  - Electronic mail
+KW  - Blocklists
+KW  - Companies
+KW  - Vectors
+KW  - Filters
+KW  - Analytical models
+KW  - Adaptation models
+KW  - Smishing
+KW  - forensics analysis
+KW  - messaging platform
+KW  - short-text message
+KW  - fraud
+DO  - 10.1109/ACCESS.2025.3597903
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 13
+VL  - 13
+JA  - IEEE Access
+Y1  - 2025
+ER  - 
+
+
+TY  - JOUR
+TI  - Characterizing Communication–Computation Interference in LLM Training and Inference
+T2  - IEEE Computer Architecture Letters
+SP  - 460
+EP  - 463
+AU  - Y. Liu
+AU  - S. Oh
+AU  - J. Pan
+AU  - D. Moon
+AU  - W. Chung
+AU  - H. Kim
+AU  - T. G. Rogers
+PY  - 2026
+KW  - Kernel
+KW  - Interference
+KW  - Radio access networks
+KW  - Regional area networks
+KW  - Tiles
+KW  - Modeling
+KW  - Parallel processing
+KW  - Waves
+KW  - Wireless Access in Vehicular Environments
+KW  - Dies
+KW  - GPU
+KW  - collective communication
+KW  - NCCL
+KW  - interference
+KW  - LLM systems
+KW  - workload characterization
+DO  - 10.1109/LCA.2026.3744334
+JO  - IEEE Computer Architecture Letters
+IS  - 2
+SN  - 1556-6064
+VO  - 25
+VL  - 25
+JA  - IEEE Computer Architecture Letters
+Y1  - July-Dec. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - FinGuardX: A Dynamic Framework for Financial Integrity Assurance System
+T2  - 2025 12th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)
+SP  - 1
+EP  - 7
+AU  - S. Kumar
+AU  - M. Kaur
+AU  - G. Ghatadi
+AU  - L. S. Harsha
+AU  - R. N. Sutluru
+PY  - 2025
+KW  - Analytical models
+KW  - Visualization
+KW  - Generative AI
+KW  - Prevention and mitigation
+KW  - Biological system modeling
+KW  - Optical character recognition
+KW  - Finance
+KW  - Fraud
+KW  - Security
+KW  - Data mining
+KW  - Fraud prevention
+KW  - PaddleOCR
+KW  - Generative AI
+KW  - digital security
+DO  - 10.1109/ICRITO66076.2025.11241333
+JO  - 2025 12th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)
+IS  - 
+SN  - 2769-2884
+VO  - 
+VL  - 
+JA  - 2025 12th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)
+Y1  - 18-19 Sept. 2025
+ER  - 
+
+
+TY  - JOUR
+TI  - Human-Centered Explainable Multimodal AI for Personalized Healthcare Diagnosis in Aging Populations
+T2  - IEEE Transactions on Computational Social Systems
+SP  - 5457
+EP  - 5467
+AU  - M. Swapna
+AU  - G. G. Devarajan
+AU  - R. P.
+AU  - T. S.
+AU  - N. Alturki
+AU  - A. K. Bashir
+PY  - 2026
+KW  - Breast cancer
+KW  - Older adults
+KW  - Medical services
+KW  - Feature extraction
+KW  - Artificial intelligence
+KW  - Accuracy
+KW  - Medical diagnostic imaging
+KW  - Aging
+KW  - Deep learning
+KW  - Imaging
+KW  - Data fusion
+KW  - elderly disease
+KW  - feature selection
+KW  - large language model (LLM)
+KW  - multimodal data
+DO  - 10.1109/TCSS.2025.3623200
+JO  - IEEE Transactions on Computational Social Systems
+IS  - 4
+SN  - 2329-924X
+VO  - 13
+VL  - 13
+JA  - IEEE Transactions on Computational Social Systems
+Y1  - Aug. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Edge-AI Wearable For Real-Time Health Monitoring, Intelligent Medical Analysis, and Proactive Alert Management
+T2  - 2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)
+SP  - 94
+EP  - 98
+AU  - P. G
+AU  - R. M
+AU  - S. Kumar
+AU  - M. K. G
+AU  - M. Fahad Abdulla
+AU  - M. G
+PY  - 2026
+KW  - Image sensors
+KW  - Occupational health
+KW  - Wearable devices
+KW  - Artificial intelligence
+KW  - Timing
+KW  - Modeling
+KW  - Monitoring
+KW  - Real-time systems
+KW  - Printing
+KW  - Displays
+KW  - Wearable Health Monitoring
+KW  - ESP32-S3
+KW  - Edge AI
+KW  - Large Language Models
+KW  - Groq API
+KW  - MAX30102
+KW  - MLX90614
+KW  - MPU6050
+KW  - Galvanic Skin Response
+KW  - Real-Time Anomaly Detection
+KW  - Medical Report Analysis
+KW  - Twilio SMS
+KW  - Socket.io
+KW  - React
+KW  - TCA9548A
+DO  - 10.1109/DISCOVER70666.2026.11766523
+JO  - 2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)
+Y1  - 9-10 Oct. 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - A Survey on the Application of Artificial Intelligence in Combating Telecom Fraud
+T2  - IEEE Access
+SP  - 94014
+EP  - 94036
+AU  - J. Gao
+AU  - P. Du
+AU  - N. Zhang
+AU  - Y. Huang
+AU  - Y. Gao
+AU  - R. Li
+PY  - 2026
+KW  - Fraud
+KW  - Modeling
+KW  - Signal detection
+KW  - Telecommunications
+KW  - Artificial intelligence
+KW  - Timing
+KW  - Surveys
+KW  - Training
+KW  - Robustness
+KW  - Educational institutions
+KW  - Telecommunication fraud detection
+KW  - large language models
+KW  - artificial intelligence
+KW  - graph neural networks
+KW  - deep learning
+DO  - 10.1109/ACCESS.2026.3704825
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 14
+VL  - 14
+JA  - IEEE Access
+Y1  - 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Systematic Mapping Study of Retrieval-Augmented Generation in IT Service Desk Operations: Techniques, Applications, and Research Gaps
+T2  - 2026 IEEE 16th Symposium on Computer Applications & Industrial Electronics (ISCAIE)
+SP  - 1
+EP  - 8
+AU  - J. Bin Khairedin
+AU  - M. S. Sulaiman
+AU  - A. Ismail
+PY  - 2026
+KW  - Retrieval augmented generation
+KW  - Modeling
+KW  - Systematics
+KW  - Management
+KW  - Printing
+KW  - Conferences
+KW  - Databases
+KW  - Artificial intelligence
+KW  - Large language models
+KW  - Optimization
+KW  - Retrieval-Augmented Generation
+KW  - RAG
+KW  - IT Service Management
+KW  - ITSM
+KW  - Service Desk
+KW  - Systematic Mapping Study
+KW  - Large Language Models
+DO  - 10.1109/ISCAIE68866.2026.11576310
+JO  - 2026 IEEE 16th Symposium on Computer Applications & Industrial Electronics (ISCAIE)
+IS  - 
+SN  - 2836-4317
+VO  - 
+VL  - 
+JA  - 2026 IEEE 16th Symposium on Computer Applications & Industrial Electronics (ISCAIE)
+Y1  - 25-26 April 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Dynamic Function Generation for Text Classification
+T2  - 2024 IEEE Congress on Evolutionary Computation (CEC)
+SP  - 1
+EP  - 8
+AU  - M. Gerber
+AU  - N. Pillay
+PY  - 2024
+KW  - Machine learning algorithms
+KW  - Reviews
+KW  - Heuristic algorithms
+KW  - Neural networks
+KW  - Text categorization
+KW  - Subspace constraints
+KW  - Germanium
+KW  - dynamic function generation
+KW  - text classification
+DO  - 10.1109/CEC60901.2024.10611777
+JO  - 2024 IEEE Congress on Evolutionary Computation (CEC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2024 IEEE Congress on Evolutionary Computation (CEC)
+Y1  - 30 June-5 July 2024
+ER  - 
+
+
+TY  - CONF
+TI  - SafeGuard AI: A Custom Deep Learning and IoT Wearable System for Real-Time Personal Safety and Assault Detection in Remote Environment
+T2  - 2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)
+SP  - 1
+EP  - 6
+AU  - P. A
+AU  - S. A. Alex
+AU  - P. M.N
+AU  - S. M. Javeed
+AU  - V. K. K
+AU  - C. G. A
+AU  - Y. K. B
+PY  - 2026
+KW  - Modeling
+KW  - Internet of Things
+KW  - Artificial intelligence
+KW  - Equations
+KW  - Wearable devices
+KW  - Printing
+KW  - Real-time systems
+KW  - Timing
+KW  - Surveillance
+KW  - Image sensors
+KW  - Edge Computing
+KW  - Ensemble Learning
+KW  - Object Detection
+KW  - Wearable IoT
+KW  - Biosensors
+KW  - Threat Assessment
+KW  - Smart Cities
+DO  - 10.1109/I4C69082.2026.11759709
+JO  - 2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)
+IS  - 
+SN  - 2473-7690
+VO  - 
+VL  - 
+JA  - 2026 6th International Conference on Circuits, Control, Communication and Computing (I4C)
+Y1  - 10-11 Sept. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Automated Text Normalization and Abbreviation Expander
+T2  - 2026 International Conference on Emerging in Computing Technologies (INCECT)
+SP  - 1
+EP  - 6
+AU  - Nithin
+AU  - H. G. M
+AU  - P. K. Shetty
+AU  - A. Murthy
+AU  - K. Shetty
+PY  - 2026
+KW  - Modeling
+KW  - Printing
+KW  - Social networking (online)
+KW  - Accuracy
+KW  - Dictionaries
+KW  - Natural language processing
+KW  - Context
+KW  - Large language models
+KW  - Pipelines
+KW  - Noise measurement
+KW  - Text Normalization
+KW  - Abbreviation Expansion
+KW  - Natural Language Processing (NLP)
+KW  - Informal Text
+KW  - Noisy Text
+KW  - Contextual Embeddings
+DO  - 10.1109/INCECT72370.2026.11742820
+JO  - 2026 International Conference on Emerging in Computing Technologies (INCECT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Emerging in Computing Technologies (INCECT)
+Y1  - 21-22 Aug. 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - When Generative AI Meets Industry 5.0: Human-Centered AIGC Service Provision for Cyber-Physical Manufacturing
+T2  - IEEE Transactions on Cognitive Communications and Networking
+SP  - 7745
+EP  - 7760
+AU  - L. Zhang
+AU  - W. Li
+AU  - H. Zhang
+AU  - X. Zhou
+AU  - A. Dong
+AU  - D. Niyato
+AU  - Z. Han
+PY  - 2026
+KW  - Payloads
+KW  - Central Processing Unit
+KW  - Electronic circuits
+KW  - Communication systems
+KW  - Internet
+KW  - Instant messaging
+KW  - Electronic messaging
+KW  - MIMO
+KW  - Wireless networks
+KW  - Internet of Things
+KW  - Artificial general intelligence (AGI)
+KW  - industry 5.0
+KW  - cyber-physical manufacturing
+KW  - AIGC service provision
+KW  - human-centered design
+KW  - hierarchical DRL
+DO  - 10.1109/TCCN.2026.3685418
+JO  - IEEE Transactions on Cognitive Communications and Networking
+IS  - 
+SN  - 2332-7731
+VO  - 12
+VL  - 12
+JA  - IEEE Transactions on Cognitive Communications and Networking
+Y1  - 2026
+ER  - 
+
+
+TY  - CONF
+TI  - SakhiSuraksha: an AI and IoT-Based Intelligent Emergency Response System for Women's Safety
+T2  - 2026 International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE)
+SP  - 1
+EP  - 6
+AU  - M. M
+AU  - S. M. S
+AU  - Y. S. Gavas
+AU  - V. Rudraraju
+AU  - A. Kanavalli
+PY  - 2026
+KW  - Accuracy
+KW  - Pipelines
+KW  - Systems architecture
+KW  - Emergency services
+KW  - Real-time systems
+KW  - Internet of Things
+KW  - Time factors
+KW  - Reliability
+KW  - Artificial intelligence
+KW  - Speech to text
+KW  - Women's safety
+KW  - Artificial intelligence
+KW  - IoT
+KW  - Emergency response
+KW  - Natural language processing
+KW  - Real-time alerts
+KW  - Mobile computing
+DO  - 10.1109/IITCEE67948.2026.11394029
+JO  - 2026 International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Intelligent and Innovative Technologies in Computing, Electrical and Electronics (IITCEE)
+Y1  - 22-23 Jan. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Aura Aid (Protection You Can Feel): An Autonomous Crisis Detection and Evidence-Based Response System
+T2  - 2026 4th International Conference on Knowledge Engineering and Communication Systems (ICKECS)
+SP  - 1
+EP  - 6
+AU  - S. Selvi
+AU  - P. Manish
+AU  - S. Logesh
+AU  - S. Nishanth
+PY  - 2026
+KW  - Artificial intelligence
+KW  - Clouds
+KW  - Modeling
+KW  - Timing
+KW  - Signal detection
+KW  - Safety
+KW  - Privacy
+KW  - Conferences
+KW  - Image sensors
+KW  - Global Positioning System
+KW  - On-Device AI
+KW  - RunAnywhere SDK
+KW  - Autonomous Crisis Detection
+KW  - ACDER Algorithm
+KW  - Sensor Fusion
+KW  - Privacy-Centric Safety
+KW  - Golden Hour
+KW  - Decentralized Intelligence
+DO  - 10.1109/ICKECS70176.2026.11527983
+JO  - 2026 4th International Conference on Knowledge Engineering and Communication Systems (ICKECS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 4th International Conference on Knowledge Engineering and Communication Systems (ICKECS)
+Y1  - 24-25 April 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Structural Inference in Undocumented Mobile Databases: A Reproducible Benchmark for Evaluating Agentic Reasoning in Digital Forensics
+T2  - 2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)
+SP  - 3118
+EP  - 3127
+AU  - J. P. Khatiwala
+AU  - D. Patel
+AU  - W. Xu
+PY  - 2026
+KW  - Modeling
+KW  - Databases
+KW  - Forensics
+KW  - Cognition
+KW  - Cognitive systems
+KW  - Joining processes
+KW  - Grounding
+KW  - Printing
+KW  - Structured Query Language
+KW  - Recording
+KW  - Digital forensics
+KW  - mobile application databases
+KW  - agentic reasoning
+KW  - structural inference
+KW  - schema agnostic analysis
+DO  - 10.1109/COMPSAC69091.2026.00463
+JO  - 2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)
+IS  - 
+SN  - 2836-3795
+VO  - 
+VL  - 
+JA  - 2026 IEEE 50th Annual Computers, Software, and Applications Conference (COMPSAC)
+Y1  - 7-10 July 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - SAFE: Sharing-Aware Prefetching for Efficient GPU Memory Management With Unified Virtual Memory
+T2  - IEEE Computer Architecture Letters
+SP  - 117
+EP  - 120
+AU  - H. Shin
+AU  - S. Bang
+AU  - H. Park
+AU  - D. Kim
+PY  - 2025
+KW  - Costs
+KW  - Correlation
+KW  - Prefetching
+KW  - Memory management
+KW  - Graphics processing units
+KW  - Machine learning
+KW  - Benchmark testing
+KW  - Hardware
+KW  - Unified virtual memory
+KW  - prefetcher
+KW  - graphics processing unit
+KW  - unified TLB
+DO  - 10.1109/LCA.2025.3553143
+JO  - IEEE Computer Architecture Letters
+IS  - 1
+SN  - 1556-6064
+VO  - 24
+VL  - 24
+JA  - IEEE Computer Architecture Letters
+Y1  - Jan.-June 2025
+ER  - 
+
+
+TY  - JOUR
+TI  - Exploring Research and Tools in AI Security: A Systematic Mapping Study
+T2  - IEEE Access
+SP  - 84057
+EP  - 84080
+AU  - S. Narula
+AU  - M. Ghasemigol
+AU  - J. Carnerero-Cano
+AU  - A. Minnich
+AU  - E. Lupu
+AU  - D. Takabi
+PY  - 2025
+KW  - Artificial intelligence
+KW  - Security
+KW  - Systematics
+KW  - Reviews
+KW  - Surveys
+KW  - Standards
+KW  - Privacy
+KW  - Ethics
+KW  - Search problems
+KW  - Data models
+KW  - AI security
+KW  - generative AI security
+KW  - AI risk assessment
+KW  - detection and defense
+KW  - ethical and societal
+DO  - 10.1109/ACCESS.2025.3567195
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 13
+VL  - 13
+JA  - IEEE Access
+Y1  - 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Incremental Risk Assessment of Progressive Elder Financial Scams via Instruction-Tuned Small Language Models
+T2  - 2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)
+SP  - 57
+EP  - 62
+AU  - P. Ghafariasl
+AU  - W. Fu
+AU  - X. Guo
+AU  - S. I. Chang
+PY  - 2026
+KW  - Modeling
+KW  - Turning
+KW  - Tuning
+KW  - Fraud
+KW  - Signal detection
+KW  - Context
+KW  - Estimation
+KW  - Printing
+KW  - Risk management
+KW  - Older adults
+KW  - elder fraud detection
+KW  - small language models
+KW  - incremental risk assessment
+KW  - multi-turn dialogue
+DO  - 10.1109/FLICS70075.2026.11621900
+JO  - 2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)
+Y1  - 9-12 June 2026
+ER  - 
+
+
+TY  - CONF
+TI  - A Systematic Mapping Study on the Use of Artificial Intelligence in Software Testing Education
+T2  - 2026 IEEE Frontiers in Education Conference (FIE)
+SP  - 1
+EP  - 9
+AU  - M. H. A. Lé
+AU  - P. H. Valle
+AU  - L. N. Paschoal
+AU  - R. V. Aranha
+PY  - 2026
+KW  - Artificial intelligence
+KW  - Software testing
+KW  - Testing
+KW  - Learning (artificial intelligence)
+KW  - Tools
+KW  - Modeling
+KW  - Reviews
+KW  - Printing
+KW  - Context
+KW  - Large language models
+KW  - Computer engineering
+KW  - Computer-based instruction
+KW  - Engineering profession
+DO  - 10.1109/FIE68827.2026.11807280
+JO  - 2026 IEEE Frontiers in Education Conference (FIE)
+IS  - 
+SN  - 2377-634X
+VO  - 
+VL  - 
+JA  - 2026 IEEE Frontiers in Education Conference (FIE)
+Y1  - 11-14 Oct. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Automated Text Summarization: A Comparative Study of Classical and Transformer Approaches
+T2  - 2026 International Conference on Sustainability, Innovation & Technology (ICSIT)
+SP  - 1
+EP  - 6
+AU  - A. Kumar
+AU  - S. Sharma
+AU  - H. Sharma
+AU  - A. Bajpai
+AU  - S. Bajpai
+AU  - R. K. Yadav
+PY  - 2026
+KW  - Modeling
+KW  - Transformers
+KW  - Sequences
+KW  - Sequential analysis
+KW  - Printing
+KW  - Training
+KW  - Algorithms
+KW  - Coherence
+KW  - Text summarization
+KW  - Timing
+KW  - Text Summarization
+KW  - Extractive Summarization
+KW  - Abstractive Summarization
+KW  - NLP
+KW  - Deep Learning
+KW  - Transformer Models
+KW  - BERT
+KW  - GPT
+DO  - 10.1109/ICSIT70359.2026.11765251
+JO  - 2026 International Conference on Sustainability, Innovation & Technology (ICSIT)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Sustainability, Innovation & Technology (ICSIT)
+Y1  - 26-27 Sept. 2026
+ER  - 
+
+
+TY  - JOUR
+TI  - Legal Natural Language Processing From 2015 to 2022: A Comprehensive Systematic Mapping Study of Advances and Applications
+T2  - IEEE Access
+SP  - 145286
+EP  - 145317
+AU  - E. Quevedo
+AU  - T. Cerny
+AU  - A. Rodriguez
+AU  - P. Rivas
+AU  - J. Yero
+AU  - K. Sooksatra
+AU  - A. Zhakubayev
+AU  - D. Taibi
+PY  - 2024
+KW  - Law
+KW  - Natural language processing
+KW  - Task analysis
+KW  - Systematics
+KW  - Information retrieval
+KW  - Surveys
+KW  - Search problems
+KW  - Deep learning
+KW  - Systematic-mapping-study
+KW  - legal-NLP
+KW  - deep learning
+DO  - 10.1109/ACCESS.2023.3333946
+JO  - IEEE Access
+IS  - 
+SN  - 2169-3536
+VO  - 12
+VL  - 12
+JA  - IEEE Access
+Y1  - 2024
+ER  - 
+
+
+TY  - JOUR
+TI  - NetRoller: Interfacing General and Specialized Models for End-to-End Autonomous Driving
+T2  - IEEE Transactions on Vehicular Technology
+SP  - 7469
+EP  - 7482
+AU  - R. Xin
+AU  - H. Liu
+AU  - X. Mei
+AU  - W. Liu
+AU  - M. Ye
+AU  - Z. Chen
+AU  - J. Ma
+PY  - 2026
+KW  - Computational modeling
+KW  - Autonomous vehicles
+KW  - Cognition
+KW  - Planning
+KW  - Data models
+KW  - Translation
+KW  - Visualization
+KW  - Trajectory
+KW  - Robustness
+KW  - Data augmentation
+KW  - End-to-end autonomous driving
+KW  - asynchronous system
+KW  - machine learning
+KW  - large model
+DO  - 10.1109/TVT.2025.3632881
+JO  - IEEE Transactions on Vehicular Technology
+IS  - 5
+SN  - 1939-9359
+VO  - 75
+VL  - 75
+JA  - IEEE Transactions on Vehicular Technology
+Y1  - May 2026
+ER  - 
+
+

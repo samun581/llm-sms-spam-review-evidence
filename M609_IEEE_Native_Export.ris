@@ -1,0 +1,399 @@
+TY  - CONF
+TI  - Multilingual SMS Spam Detection with Large Language Models
+T2  - 2025 33rd Signal Processing and Communications Applications Conference (SIU)
+SP  - 1
+EP  - 4
+AU  - A. Gündüz
+AU  - A. Özkan
+PY  - 2025
+KW  - Privacy
+KW  - Large language models
+KW  - Phishing
+KW  - Prevention and mitigation
+KW  - Signal processing
+KW  - Message services
+KW  - Multilingual
+KW  - Fraud
+KW  - Telecommunications
+KW  - Security
+KW  - Spam detection
+KW  - Large Language Models
+KW  - Open-source models
+KW  - Fine-tuning
+KW  - SMS classification
+KW  - Multilingual NLP
+KW  - Qwen 2.5
+KW  - ChatGPT-4o
+KW  - Phishing detection
+KW  - Fraud prevention
+DO  - 10.1109/SIU66497.2025.11112331
+JO  - 2025 33rd Signal Processing and Communications Applications Conference (SIU)
+IS  - 
+SN  - 2165-0608
+VO  - 
+VL  - 
+JA  - 2025 33rd Signal Processing and Communications Applications Conference (SIU)
+Y1  - 25-28 June 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Zero-Shot Prompting for SMS Spam Detection using Large Language Models
+T2  - 2026 9th International Conference on Inventive Computation Technologies (ICICT)
+SP  - 1546
+EP  - 1551
+AU  - B. Prasetiyo
+AU  - H. Ramadhan
+AU  - M. F. Al Hakim
+PY  - 2026
+KW  - Modeling
+KW  - Unsolicited e-mail
+KW  - Signal detection
+KW  - Poles and zeros
+KW  - Printing
+KW  - Labeling
+KW  - Large language models
+KW  - Filtering
+KW  - Filters
+KW  - Machine learning
+KW  - SMS Spam Detection
+KW  - Large Language Models
+KW  - Zero-Shot Prompting
+KW  - Prompt-Based Learning
+KW  - Text Classification
+DO  - 10.1109/ICICT68280.2026.11510775
+JO  - 2026 9th International Conference on Inventive Computation Technologies (ICICT)
+IS  - 
+SN  - 2767-7788
+VO  - 
+VL  - 
+JA  - 2026 9th International Conference on Inventive Computation Technologies (ICICT)
+Y1  - 15-17 April 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Optimizing SMS Spam Detection with Large Language Models and Transformer Architectures
+T2  - 2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)
+SP  - 1
+EP  - 6
+AU  - M. N. Ahmed
+AU  - A. S. M. Shakil Ahamed
+AU  - F. S. Tamim
+PY  - 2025
+KW  - Large language models
+KW  - Transfer learning
+KW  - Text categorization
+KW  - Linguistics
+KW  - Message services
+KW  - Transformers
+KW  - Reliability engineering
+KW  - Vectors
+KW  - Intelligent systems
+KW  - Logistics
+KW  - Machine Learning(ML)
+KW  - Deep learning(DL)
+KW  - Transfer Learning
+KW  - Text classification
+KW  - Spam detection
+KW  - and Large Language Model(LLM)
+DO  - 10.1109/ECCE64574.2025.11013998
+JO  - 2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 International Conference on Electrical, Computer and Communication Engineering (ECCE)
+Y1  - 13-15 Feb. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Using Large Language Models to Mitigate Human-Induced Bias in SMS Spam: An Empirical Approach
+T2  - 2025 IEEE 4th International Conference on AI in Cybersecurity (ICAIC)
+SP  - 1
+EP  - 7
+AU  - G. S. Fuhnwi
+AU  - M. Revelle
+AU  - B. Whitaker
+AU  - C. Izurieta
+PY  - 2025
+KW  - Accuracy
+KW  - Large language models
+KW  - Text categorization
+KW  - Training data
+KW  - Machine learning
+KW  - Linguistics
+KW  - Message services
+KW  - Labeling
+KW  - Smart phones
+KW  - Context modeling
+KW  - SMS
+KW  - LLMs
+KW  - Bias
+KW  - Fairness
+KW  - EOD
+KW  - SPD
+KW  - Balanced Accuracy
+DO  - 10.1109/ICAIC63015.2025.10848636
+JO  - 2025 IEEE 4th International Conference on AI in Cybersecurity (ICAIC)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE 4th International Conference on AI in Cybersecurity (ICAIC)
+Y1  - 5-7 Feb. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Application of Large Language Model-Based Data Augmentation in Short Text Classification
+T2  - 2026 IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)
+SP  - 1
+EP  - 5
+AU  - S. Zhou
+AU  - X. Mei
+PY  - 2026
+KW  - Modeling
+KW  - Data augmentation
+KW  - Large language models
+KW  - Training
+KW  - Translation
+KW  - Back
+KW  - Filtering
+KW  - Filters
+KW  - Text categorization
+KW  - Unsolicited e-mail
+KW  - Large Language Models (LLMs)
+KW  - Data Augmentation
+KW  - Short Text Classification
+KW  - Back-Translation
+KW  - EDA
+DO  - 10.1109/PRMVAI70103.2026.11605499
+JO  - 2026 IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 IEEE International Conference on Pattern Recognition, Machine Vision and Artificial Intelligence (PRMVAI)
+Y1  - 22-24 May 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Agentic Knowledge Distillation: Autonomous Training of Small Language Models for SMS Threat Detection
+T2  - 2026 21st European Dependable Computing Conference Companion Proceedings (EDCC-C)
+SP  - 102
+EP  - 109
+AU  - A. ElZemity
+AU  - J. Sylvester
+AU  - B. Arief
+AU  - R. De Lemos
+PY  - 2026
+KW  - Large language models
+KW  - Modeling
+KW  - Tuning
+KW  - Training
+KW  - Optimization
+KW  - Unsolicited e-mail
+KW  - Labeling
+KW  - Synthetic data
+KW  - Generative Pre-trained transformer
+KW  - Accuracy
+KW  - agentic AI
+KW  - knowledge distillation
+KW  - large language models
+KW  - synthetic data generation
+KW  - SMS spam detection
+DO  - 10.23919/EDCCCCPS00002.2026.00043
+JO  - 2026 21st European Dependable Computing Conference Companion Proceedings (EDCC-C)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 21st European Dependable Computing Conference Companion Proceedings (EDCC-C)
+Y1  - 7-10 April 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Email & SMS Spam Detection
+T2  - 2026 International Conference on Intelligent and Smart Computing (iSmartComp)
+SP  - 62
+EP  - 66
+AU  - A. Singh
+AU  - A. M. Tripathi
+AU  - S. Setia
+AU  - T. Shrivastava
+AU  - R. Kumar
+AU  - J. P. Narayan
+PY  - 2026
+KW  - Modeling
+KW  - Unsolicited e-mail
+KW  - Electronic mail
+KW  - Bit error rate
+KW  - Signal detection
+KW  - Filtering
+KW  - Machine learning
+KW  - Printing
+KW  - Support vector machines
+KW  - Filters
+KW  - SVM
+KW  - BERT
+KW  - Naive Bayes
+KW  - SMS
+KW  - spam
+DO  - 10.1109/iSmartComp69669.2026.11801055
+JO  - 2026 International Conference on Intelligent and Smart Computing (iSmartComp)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 International Conference on Intelligent and Smart Computing (iSmartComp)
+Y1  - 29-30 Aug. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - BantayText: Machine Learning-Based Detection of Scam SMS in the Philippines
+T2  - 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+SP  - 719
+EP  - 724
+AU  - P. Parker
+AU  - M. H. Sanchez
+AU  - N. Harry So
+AU  - L. R. Jaime
+AU  - A. Hiro Ishikawa
+AU  - N. Zamin
+PY  - 2025
+KW  - Accuracy
+KW  - Computational modeling
+KW  - Large language models
+KW  - Neural networks
+KW  - Pipelines
+KW  - Machine learning
+KW  - Message services
+KW  - Real-time systems
+KW  - Bayes methods
+KW  - Protection
+KW  - scam detection
+KW  - machine learning
+KW  - short messaging system (SMS)
+KW  - spam
+KW  - Filipino scam message
+DO  - 10.1109/FMLDS67896.2025.00121
+JO  - 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2025 IEEE International Conference on Future Machine Learning and Data Science (FMLDS)
+Y1  - 2-5 Nov. 2025
+ER  - 
+
+
+TY  - CONF
+TI  - Contrastive Evidence Retrieval-Augmented Generation for Scam Text Detection
+T2  - 2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)
+SP  - 1089
+EP  - 1093
+AU  - Y. Huang
+AU  - W. Sun
+AU  - J. Guo
+PY  - 2026
+KW  - Retrieval augmented generation
+KW  - Large language models
+KW  - Testing
+KW  - Modeling
+KW  - Signal detection
+KW  - Phishing
+KW  - Printing
+KW  - Protocols
+KW  - Conferences
+KW  - Equations
+KW  - retrieval-augmented generation
+KW  - scam-text detection
+KW  - evidence conflict
+KW  - uncertainty
+KW  - temporal generalization
+KW  - adversarial robustness
+DO  - 10.1109/CBASE71970.2026.11797042
+JO  - 2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)
+IS  - 
+SN  - 
+VO  - 
+VL  - 
+JA  - 2026 5th International Conference on Cloud Computing, Big Data Application and Software Engineering (CBASE)
+Y1  - 23-25 Oct. 2026
+ER  - 
+
+
+TY  - CONF
+TI  - Detecting Spam and Malware Using BERT and LLMs
+T2  - 2024 25th International Arab Conference on Information Technology (ACIT)
+SP  - 1
+EP  - 6
+AU  - S. Altamimi
+AU  - M. Ababneh
+PY  - 2024
+KW  - Measurement
+KW  - Accuracy
+KW  - Prevention and mitigation
+KW  - Bidirectional control
+KW  - Transformers
+KW  - Malware
+KW  - Encoding
+KW  - Natural language processing
+KW  - Computer security
+KW  - Resilience
+KW  - Large Language Model
+KW  - Bidirectional Encoder Representations Transformers
+KW  - Deep Learning
+KW  - Machine Learning
+KW  - Natural Language Processing
+KW  - Malware Detection
+DO  - 10.1109/ACIT62805.2024.10877264
+JO  - 2024 25th International Arab Conference on Information Technology (ACIT)
+IS  - 
+SN  - 2831-4948
+VO  - 
+VL  - 
+JA  - 2024 25th International Arab Conference on Information Technology (ACIT)
+Y1  - 10-12 Dec. 2024
+ER  - 
+
+
+TY  - CONF
+TI  - Performance Benchmarking of ML and DL Approaches for TextClassification Across Multiple Datasets
+T2  - 2026 7th International Conference on Computer Engineering and Application (ICCEA)
+SP  - 597
+EP  - 601
+AU  - K. Li
+AU  - Y. Zhu
+PY  - 2026
+KW  - Modeling
+KW  - Algorithms
+KW  - Text categorization
+KW  - Transformers
+KW  - Long short term memory
+KW  - Training
+KW  - Machine learning
+KW  - Deep learning
+KW  - Accuracy
+KW  - Printing
+KW  - Text classification
+KW  - Machine learning
+KW  - Deep learning
+KW  - Transformer
+KW  - Natural language processing
+DO  - 10.1109/ICCEA69962.2026.11743541
+JO  - 2026 7th International Conference on Computer Engineering and Application (ICCEA)
+IS  - 
+SN  - 2159-1288
+VO  - 
+VL  - 
+JA  - 2026 7th International Conference on Computer Engineering and Application (ICCEA)
+Y1  - 15-17 May 2026
+ER  - 
+
+
