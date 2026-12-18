@@ -36,7 +36,7 @@ Table S1 reports dataset, language/class information, configuration, evaluation 
 | S18: Park and Choi (2025). SMS pipeline; Published | Kaggle SMS corpus, called email in parts of text. Language: English. Balance: NE in this extraction | GPT-4/GPT-4o as inconsistently named; exact endpoint NE. GPT-4/GPT-4o reasoning prompts; sample details underspecified | 96%; F1: 0.98 (as reported). SMS/email wording, model naming and sample detail are inconsistent/underspecified |
 | S19: Tang and Li (2025). SMS pipeline; Preprint | SMS arm separate from two email corpora. Language: English SMS arm. Balance: NE in this extraction | GPT-2 adaptation; checkpoint suffix NE. Adapted GPT-2, test monitored each epoch; SMS adversarial attacks explicitly omitted | 99.29% SMS after two epochs; F1: 95.30% SMS. SMS attacks explicitly omitted; test performance monitored each epoch; preliminary version |
 | S20: Schwarz et al. (2025b). SMS pipeline; Published | Private Sinch platform one-day traffic (April 2024); campaign labeling. Language: Multilingual; complete language list NE. Balance: NE; campaign-level platform labels | Llama2/3; Gemma-7b; Gemma-2-9b; Gemini-pro; exact provider snapshots NE. Zero-shot versus chain-of-thought on same campaign samples; separate label propagation | Not reported in selected table; F1: Gemini-pro zero-shot 85.55%, CoT82.65%; Gemma 7B54.21% versus 68.97%. Private platform, campaign unit and selected traffic window |
-| S22: Ali et al. (2025). SMS pipeline; Published | 2,561 Portuguese mobile-money SMS:552 smish, 2009 ham. Language: Portuguese. Balance: 552 smishing / 2009 ham | Dolly-v2-12B; Mistral-Small-24B; Qwen2.5-14B; EuroLLM-9B (Section 5.1); repository revision/instruct suffix NE. Four LLMs, English/Portuguese prompts, demonstration counts varied | NE do not equate macro-F1 with accuracy; F1: Qwen 14B16-shot macro-F1 0.79(pt)/0.78(en); zero-shot 0.59(pt)/0.55(en). Portuguese mobile-money task and regional corpus |
+| S22: Ali et al. (2025). SMS pipeline; Published | 2,561 Portuguese mobile-money SMS:552 smish, 2009 ham. Language: Portuguese. Balance: 552 smishing / 2009 ham | Dolly-v2-12B; Mistral-Small-24B; Qwen2.5-14B; EuroLLM-9B (Section 5.1); repository revision/instruct suffix NE. Four LLMs; standardised English/Portuguese prompts; balanced legitimate/smishing demonstrations; 0–16 shots; independent demonstration/test separation NE; four NVIDIA A10 GPUs | NE do not equate macro-F1 with accuracy; F1: Qwen 14B16-shot macro-F1 0.79(pt)/0.78(en); zero-shot 0.59(pt)/0.55(en). Portuguese mobile-money task and regional corpus |
 
 ### Table S1c. Included studies 17–24
 
@@ -506,3 +506,14 @@ The strict empty subset is not evidence that every result is false. Most D1/D3 a
 | D4 Metric and denominator consistency | 32 | 10 | 10 | 1 |
 
 Domain counts describe all 53 evidence-role records, including provenance/context sources; they are not 53 independent detector experiments.
+
+
+## S20. Final retrieval and field-verification pass
+
+A final primary-source check on 18 December 2026 did not recover the five outstanding full reports. Publisher subscription previews, author publication listings and verification pages are not treated as full-text appraisal. The five remain outside the retained performance synthesis; the collection remains 53 primary sources and 58 bibliography entries. The separate M609_Final_Verification.csv records each source, checked route and outcome.
+
+Publisher records supplied missing article locators for Filali et al. (2026), Hadi et al. (2026) and the issue number for Rauf et al. (2026). The ACL record and primary PDF supplied the full AfricaNLP workshop title, DOI, place, publisher and date for Ali et al. (2025); its final author's surname is recorded as Lopes Cardoso in the publisher BibTeX. These corrections do not change the extracted outcomes or the synthesis.
+
+The MOZ-Smishing primary PDF was rechecked: Section 5.1 specifies balanced labelled demonstrations, standardised prompts and four NVIDIA A10 cards; Table 2 distinguishes Portuguese/English prompt conditions and class/macro-F1. This verifies the setup description, not an exact checkpoint revision or independent example/test separation. Missing fields are not filled from assumptions.
+
+The broad ACM set, Scopus document searching and independent second screening remain incomplete. This verification pass does not resolve those limits or establish exhaustive database coverage.

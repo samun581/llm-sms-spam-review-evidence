@@ -13,6 +13,9 @@ This repository supplies the detailed study comparisons and audit records refere
 - [Complete study extraction](M609_Complete_Study_Extraction.csv): 53 rows, with source locations, configurations, metrics, resource/replication evidence and four appraisal domains.
 - [Bias-linked comparison sensitivity](M609_Bias_Linked_Sensitivity.csv): connects the numerical comparisons to study-level appraisal.
 
+- [Full reference list](M609_References.md): bibliography matching the accompanying manuscript.
+- [Final verification ledger](M609_Final_Verification.csv): ten retrieval, bibliographic and protocol checks on 18 December 2026.
+
 ## Search and verification records
 
 | File | Purpose |
@@ -38,4 +41,4 @@ Eighteen performance contrasts come from thirteen records, with a separate label
 
 This repository contains review records and bibliographic metadata, not copies of third-party research papers, private messages, class recordings, assessment instructions or professor feedback. Publisher abstracts are omitted from the public CSV/RIS copies; original citation-and-abstract exports are retained separately in the review working records. Titles, authors and source links identify the underlying works; rights in those works remain with their respective owners. No blanket licence for third-party content is asserted.
 
-The repository creation/upload date does not establish when the literature was originally read. Search and inspection dates are recorded in the review records themselves.
+Search and inspection dates are recorded in the review records.
